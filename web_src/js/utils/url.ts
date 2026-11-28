@@ -17,3 +17,7 @@ export function toOriginUrl(urlStr: string) {
   } catch {}
   return urlStr;
 }
+
+export function pathWithQuery(url: URL | Location) {
+  return url.pathname + url.search;
+}
